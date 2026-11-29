@@ -1,0 +1,64 @@
+{
+ "handles": {
+  "type": "textfield",
+  "label": "Handles (one per line)",
+  "value": "@sora.lowend\n@sora.sets\nsora.lowend",
+  "group": "Socials"
+ },
+ "label": {
+  "type": "text",
+  "label": "Label",
+  "value": "Find me",
+  "group": "Socials"
+ },
+ "seconds": {
+  "type": "number",
+  "label": "Seconds each",
+  "value": 8,
+  "min": 3,
+  "max": 60,
+  "group": "Socials"
+ },
+ "palette": {
+  "type": "dropdown",
+  "label": "Palette",
+  "value": "uv-acid",
+  "options": {
+   "uv-acid": "UV acid",
+   "ember": "Ember",
+   "ice": "Ice",
+   "custom": "Custom"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Custom accent",
+  "value": "#B9FF2E",
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 90,
+  "min": 50,
+  "max": 100,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Gentle mode (reduce motion)",
+  "value": false,
+  "group": "Look"
+ }
+}

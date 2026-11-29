@@ -1,0 +1,97 @@
+{
+ "command": {
+  "type": "text",
+  "label": "Request command",
+  "value": "!request",
+  "group": "Requests"
+ },
+ "rows": {
+  "type": "slider",
+  "label": "Rows shown",
+  "value": 5,
+  "min": 3,
+  "max": 6,
+  "step": 1,
+  "group": "Requests"
+ },
+ "perPerson": {
+  "type": "number",
+  "label": "Requests each person can have waiting",
+  "value": 2,
+  "min": 1,
+  "max": 10,
+  "group": "Requests"
+ },
+ "maxQueue": {
+  "type": "number",
+  "label": "Longest queue",
+  "value": 30,
+  "min": 3,
+  "max": 100,
+  "group": "Requests"
+ },
+ "open": {
+  "type": "checkbox",
+  "label": "Taking requests",
+  "value": true,
+  "group": "Requests"
+ },
+ "empty": {
+  "type": "text",
+  "label": "When the queue is empty",
+  "value": "Send a song in chat",
+  "group": "Requests"
+ },
+ "next": {
+  "type": "button",
+  "label": "Played it: next song",
+  "group": "Requests"
+ },
+ "clear": {
+  "type": "button",
+  "label": "Clear the queue",
+  "group": "Requests"
+ },
+ "palette": {
+  "type": "dropdown",
+  "label": "Palette",
+  "value": "uv-acid",
+  "options": {
+   "uv-acid": "UV acid",
+   "ember": "Ember",
+   "ice": "Ice",
+   "custom": "Custom"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Custom accent",
+  "value": "#B9FF2E",
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 90,
+  "min": 50,
+  "max": 100,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Gentle mode (reduce motion)",
+  "value": false,
+  "group": "Look"
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "label": {
+  "type": "text",
+  "label": "Label",
+  "value": "Tap tempo",
+  "group": "BPM"
+ },
+ "defaultBpm": {
+  "type": "number",
+  "label": "Starting BPM",
+  "value": 128,
+  "min": 40,
+  "max": 240,
+  "group": "BPM"
+ },
+ "tap": {
+  "type": "button",
+  "label": "Tap beat",
+  "group": "BPM"
+ },
+ "reset": {
+  "type": "button",
+  "label": "Reset",
+  "group": "BPM"
+ },
+ "palette": {
+  "type": "dropdown",
+  "label": "Palette",
+  "value": "uv-acid",
+  "options": {
+   "uv-acid": "UV acid",
+   "ember": "Ember",
+   "ice": "Ice",
+   "custom": "Custom"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Custom accent",
+  "value": "#B9FF2E",
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 90,
+  "min": 50,
+  "max": 100,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Gentle mode (reduce motion)",
+  "value": false,
+  "group": "Look"
+ }
+}

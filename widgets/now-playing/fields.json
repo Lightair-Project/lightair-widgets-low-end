@@ -1,0 +1,74 @@
+{
+ "label": {
+  "type": "text",
+  "label": "Label",
+  "value": "Now playing",
+  "group": "Now playing"
+ },
+ "showArt": {
+  "type": "checkbox",
+  "label": "Album art",
+  "value": true,
+  "group": "Now playing"
+ },
+ "showAlbum": {
+  "type": "checkbox",
+  "label": "Album name",
+  "value": true,
+  "group": "Now playing"
+ },
+ "hideWhenStopped": {
+  "type": "checkbox",
+  "label": "Hide when nothing plays",
+  "value": true,
+  "group": "Now playing"
+ },
+ "idle": {
+  "type": "text",
+  "label": "When nothing plays",
+  "value": "Nothing playing",
+  "group": "Now playing"
+ },
+ "palette": {
+  "type": "dropdown",
+  "label": "Palette",
+  "value": "uv-acid",
+  "options": {
+   "uv-acid": "UV acid",
+   "ember": "Ember",
+   "ice": "Ice",
+   "custom": "Custom"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Custom accent",
+  "value": "#B9FF2E",
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 90,
+  "min": 50,
+  "max": 100,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Gentle mode (reduce motion)",
+  "value": false,
+  "group": "Look"
+ }
+}
